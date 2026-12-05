@@ -1,0 +1,11 @@
+name: Demon Filter
+description: Web-based loot filter tool for Path of Exile 2.
+url: https://demonfilter.com/
+games: [poe2]
+category: loot-filters
+tags: [loot-filter]
+platforms: [web]
+pricing: free
+openSource: false
+status: active
+lastVerified: 2026-12-05
