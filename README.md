@@ -18,6 +18,25 @@ when someone last checked the entry. Each tool keeps its metadata and images in 
 
 The catalogue lives in [`tools/`](tools). Adding a tool is one pull request with a new directory.
 
+### Listing criteria
+
+New listings must offer a meaningful benefit compared with tools already listed. Examples include
+a useful feature, better accuracy or usability, improved accessibility, platform or language support,
+or lower cost. Explain that benefit in your pull request and compare the tool with the closest
+existing alternatives.
+
+Copies, cosmetic reskins, and AI wrappers that add no practical value will be declined. An
+AI-generated interface or an AI feature alone is not enough to qualify.
+
+Tools should feel complete and be ready for regular use. Alpha or beta releases seeking testers
+will be declined.
+
+Feature overlap is expected as tools evolve. An existing listing will not be removed solely because
+another tool catches up or offers more features. Maintainers may reassess or remove listings for
+tools that are outdated or no longer provide meaningful value to players.
+
+### Submit a tool
+
 1. Fork this repository, or use
    [the new-file link](https://github.com/poetoollist/exile.party/new/main/tools?filename=your-tool%2Fabout.yaml)
    and GitHub will fork it for you.
@@ -53,7 +72,8 @@ The catalogue lives in [`tools/`](tools). Adding a tool is one pull request with
    `tools/your-tool/shots/` and list their filenames under `screenshots:` in display order.
 4. Run `bun run validate`. It checks every entry and asset, and prints the offending path if
    anything is wrong.
-5. Open a pull request.
+5. Open a pull request and complete the template. Explain what the tool adds compared with
+   existing alternatives, and include images or explain why they are unavailable.
 
 ### Fields
 
