@@ -14,11 +14,12 @@ tags:
 platforms:
   - windows
   - linux
+  - macos
 pricing: free
 openSource: true
 byMaintainer: true
 status: active
-lastVerified: 2026-09-08
+lastVerified: 2026-12-06
 screenshots:
   - current-session.png
   - session-detail.png
