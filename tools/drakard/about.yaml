@@ -1,0 +1,18 @@
+name: Drakard
+description: "Drakard is a free Windows app for Path of Exile 2 with a build planner, crafting calculator and simulator, and multi-step crafting methods."
+url: https://poe2drakard.com/
+games:
+  - poe2
+category: crafting
+alsoIn:
+  - build-planning
+tags:
+  - crafting-calculator
+  - crafting-simulator
+  - build-planner
+platforms:
+  - windows
+pricing: free
+openSource: false
+status: active
+lastVerified: 2026-12-08
