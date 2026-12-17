@@ -1,0 +1,22 @@
+name: Gamekin
+author: Gamekin
+description: Windows overlay that reads Path of Building builds and lets players create, pin and revise act checklists and skill reminders by voice or text.
+url: https://www.gamekin.app/en
+games: [poe1, poe2]
+category: overlays-and-companions
+alsoIn: [leveling-and-guides]
+tags: [overlay, path-of-building, voice-commands, leveling, ai-assistant]
+platforms: [windows]
+languages: [fr, de, es, pt-BR]
+pricing: freemium
+openSource: false
+status: active
+lastVerified: 2026-12-17
+notes: The AI assistant uses cloud processing and credits. The free plan has a monthly allowance. In-game Build Planner export is specific to PoE 2.
+screenshots: [guide.jpg, extensions.jpg, profiles.jpg]
+videos:
+  - youtube: XqNDyq0Or4g
+    title: 'Path of Exile 2 1.0 — J’ai laissé une IA choisir mon build de départ'
+    channel: Gamekin
+    byCreator: true
+    game: poe2
