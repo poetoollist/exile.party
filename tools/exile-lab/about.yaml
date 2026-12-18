@@ -1,0 +1,21 @@
+name: Exile Lab
+author: Exile Lab
+headline: Compare PoE 2 gear swaps across fixed builds and inspect the tradeoffs in Path of Building
+description: Search precomputed gear pairs and trios by skill, hit DPS, effective HP and maximum hit. Check which item caused a change by exporting the reference, individual swaps and combinations to Path of Building.
+url: https://exilelab.io/
+games:
+  - poe2
+category: build-planning
+tags:
+  - build-sharing
+  - import-export
+  - dps-calculator
+platforms:
+  - web
+pricing: free
+openSource: false
+status: active
+lastVerified: 2026-12-18
+screenshots:
+  - comparison.jpg
+  - items.jpg
