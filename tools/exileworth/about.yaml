@@ -1,0 +1,31 @@
+name: ExileWorth
+headline: Item price checks and trade whispers on macOS and Windows
+description: In-game overlay that compares trade listings by rarity and modifier
+  rolls, tracks saved searches with price alerts, and scans Expedition Runeshape
+  rewards in Path of Exile 2.
+url: https://wild-butterfly.github.io/ExileWorth/
+games:
+  - poe1
+  - poe2
+category: trade
+alsoIn:
+  - overlays-and-companions
+tags:
+  - price-check
+  - overlay
+  - trade
+  - price-alerts
+  - expedition
+platforms:
+  - windows
+  - macos
+pricing: free
+openSource: true
+source: https://github.com/wild-butterfly/ExileWorth
+status: active
+lastVerified: 2026-12-20
+notes: Requires the English game client. On Mac, item checks need Accessibility
+  and the optional Expedition scanner needs Screen Recording.
+screenshots:
+  - mac-item-price.webp
+  - windows-expedition.webp
