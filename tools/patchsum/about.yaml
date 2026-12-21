@@ -1,0 +1,21 @@
+name: PatchSum
+headline: Patch notes filtered to the class and ascendancy you play
+description: Patch notes sorted by class and ascendancy, showing buffs, nerfs
+  and before-and-after values, with patch history and a patch calendar.
+url: https://patchsum.com/poe2/
+games:
+  - poe2
+category: economy-and-data
+tags:
+  - patch-notes
+  - class-changes
+  - balance
+platforms:
+  - web
+languages:
+  - es
+  - pt-BR
+pricing: free
+openSource: false
+status: active
+lastVerified: 2026-12-21
