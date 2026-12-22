@@ -1,0 +1,25 @@
+name: 9SKY Vision
+author: 9SKY
+headline: Price an item from a photo of your TV or monitor
+description: Android app that reads a photo of an item tooltip on the phone and estimates its price
+  from trade listings, for console players who cannot copy item text.
+url: https://ninthskygames.com/en/poe2/vision
+games:
+  - poe2
+category: trade
+tags:
+  - price-check
+  - console
+  - camera
+  - mobile
+platforms:
+  - android
+pricing: free
+openSource: false
+status: active
+lastVerified: 2026-12-22
+notes: Installed as an APK from the site, not from Google Play. The interface is in English and
+  Turkish.
+screenshots:
+  - price.webp
+  - camera.webp
