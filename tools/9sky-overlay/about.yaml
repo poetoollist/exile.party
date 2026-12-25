@@ -1,0 +1,37 @@
+name: 9SKY Overlay
+author: 9SKY
+headline: Price checks, build coaching and a trade window on top of the game
+description:
+  Open source overlay that prices the item you copy, scores it against your build, walks you
+  through the campaign and build stages, and turns trade whispers into cards.
+url: https://ninthskygames.com/en/poe2/overlay
+games:
+  - poe2
+category: overlays-and-companions
+alsoIn:
+  - trade
+  - leveling-and-guides
+tags:
+  - overlay
+  - price-check
+  - leveling
+  - build-guide
+  - trade
+platforms:
+  - windows
+pricing: free
+openSource: true
+source: https://github.com/berkayerdinc/9sky-overlay
+status: active
+lastVerified: 2026-12-25
+notes: The interface is in English and Turkish. The Windows installer has no paid code-signing
+  certificate yet, so SmartScreen may warn about it. A macOS version is in beta.
+screenshots:
+  - item-card.webp
+  - trade-window.webp
+  - waystone-card.webp
+videos:
+  - youtube: Kfg2Vx8PDjw
+    title: 'The Most Detailed Free PoE2 Overlay: 31+ Tools in One App (Price Check, Build Guide, Trade)'
+    channel: 9SKY
+    byCreator: true
