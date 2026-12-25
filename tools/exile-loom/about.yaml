@@ -1,0 +1,29 @@
+name: Exile Loom
+author: Clarke-Projects
+headline: Local PoE 2 build planning, gear search and loot filters on Linux
+description: Native Linux build planner with equipment and skill editing, passive trees, supported damage calculations, crafting, gear-derived stash and vendor regex, build-aware loot filters and optional local MCP.
+url: https://github.com/Clarke-Projects/exile-loom
+games:
+  - poe2
+category: build-planning
+alsoIn:
+  - crafting
+  - regex-and-search
+  - loot-filters
+tags:
+  - offline
+  - import-export
+  - dps-calculator
+  - regex
+  - mcp
+platforms:
+  - linux
+pricing: free
+openSource: true
+status: active
+lastVerified: 2026-12-25
+notes: Native preview with explicitly documented limits in calculation coverage and crafting odds.
+screenshots:
+  - equipment.png
+  - skill-gems.png
+  - loot-filters.png
