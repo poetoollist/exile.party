@@ -1,0 +1,12 @@
+name: PoE Craft Helper
+description: Checks item modifiers after each manual currency click in the English PoE 1 client, sounds an alert and blocks further left clicks in the game when the selected targets match.
+url: https://yehoryemelianov.github.io/poe-craft-helper/
+games: [poe1]
+category: crafting
+tags: [item-crafting, mod-tracking, map-rolling]
+platforms: [windows]
+pricing: free
+openSource: true
+source: https://github.com/yehoryemelianov/poe-craft-helper
+status: active
+lastVerified: 2026-12-25
