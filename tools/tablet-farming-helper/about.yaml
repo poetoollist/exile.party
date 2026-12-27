@@ -1,0 +1,33 @@
+name: Tablet Farming Helper
+headline: Plan tablet farming, price items in game and restyle your loot filter
+description: Windows app that picks tablet rolls for a farming goal and opens the
+  matching trade search, shows a price popup in game, and edits the sounds and
+  looks of an existing loot filter.
+url: https://github.com/xtheredshirtx/poe2-tablet-farming-helper
+games:
+  - poe2
+category: overlays-and-companions
+alsoIn:
+  - trade
+  - loot-filters
+  - atlas-and-maps
+tags:
+  - tablets
+  - waystones
+  - farming
+  - price-check
+  - overlay
+  - loot-filter
+platforms:
+  - windows
+pricing: free
+openSource: true
+status: active
+lastVerified: 2026-12-26
+notes: Requires the English game client. The installer is not signed, so Windows
+  may show a warning. Farming profits are player estimates.
+screenshots:
+  - tablet-farming.webp
+  - tablet-goals.webp
+  - loot-filter.webp
+  - price-check.webp
