@@ -1,0 +1,33 @@
+name: Dads of Exile
+author: Dads of Exile
+headline: Plan two characters that help each other
+description: 'Web tools for players with limited time: a planner for two characters
+  across all 45 class pairs, a stash count from a screenshot of the currency tab, crafting
+  help for an item you found, and a loot filter built from current prices.'
+url: https://dadsofexile.com/
+games:
+  - poe2
+category: build-planning
+alsoIn:
+  - economy-and-data
+  - crafting
+  - loot-filters
+tags:
+  - duo
+  - co-op
+  - stash-value
+  - gear-check
+  - loot-filter
+  - console
+platforms:
+  - web
+pricing: freemium
+openSource: false
+status: active
+lastVerified: 2026-12-26
+notes: No account needed. Written plans, answers and stash pictures have a free limit,
+  which a paid pass raises.
+screenshots:
+  - duo-plan.webp
+  - stash-count.webp
+  - support-builds.webp
