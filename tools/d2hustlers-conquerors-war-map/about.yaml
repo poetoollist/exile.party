@@ -1,0 +1,22 @@
+name: D2 Hustlers Conquerors War Map
+headline: See who holds every castle in the Conquerors of Wraeclast war and how control has shifted
+description: Live map of the Conquerors of Wraeclast castle war from GGG's public castle API, with
+  faction standings, recent captures and a chart of how many castles each faction has held over time.
+url: https://d2hustlers.com/poe2/league/war
+games:
+  - poe2
+category: league-specific
+tags:
+  - conquerors
+  - castles
+  - faction-war
+  - league
+platforms:
+  - web
+pricing: free
+openSource: false
+status: active
+lastVerified: 2026-12-22
+author: D2 Hustlers
+screenshots:
+  - war-map.png
