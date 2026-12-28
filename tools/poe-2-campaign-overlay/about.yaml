@@ -1,0 +1,12 @@
+name: PoE 2 Campaign Overlay
+description: A Windows overlay that follows campaign zones from the local PoE 2 client log and tracks permanent rewards per character.
+url: https://github.com/OptimumAF/poe2-campaign-overlay
+games: [poe2]
+category: overlays-and-companions
+tags: [overlay, campaign, leveling, permanent-rewards]
+platforms: [windows]
+pricing: free
+openSource: true
+status: active
+lastVerified: '2026-12-07'
+notes: The Windows installer is unsigned. Campaign coverage was reviewed against Early Access 0.5.5 and still needs a full 1.0 walkthrough.
