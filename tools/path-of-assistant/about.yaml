@@ -1,0 +1,38 @@
+name: Path of Assistant
+headline: See what an item does to your own character's DPS, in game
+description: Desktop app and in-game overlay that imports your Path of Building 2 build, compares copied items on your own character, and finds the upgrades, supports and runes that add the most.
+url: https://pathofassistant.ariftahab.dev/
+games:
+  - poe2
+category: build-planning
+alsoIn:
+  - overlays-and-companions
+tags:
+  - overlay
+  - path-of-building
+  - item-comparison
+  - upgrade-finder
+  - mcp
+platforms:
+  - windows
+  - macos
+  - linux
+languages:
+  - de
+  - es
+  - fr
+  - pt-BR
+  - ru
+  - ja
+  - ko
+  - zh-Hant
+pricing: free
+openSource: true
+source: https://github.com/ariftahab/path-of-assistant
+screenshots:
+  - equipment.webp
+  - skills.webp
+  - tree.webp
+status: active
+lastVerified: 2026-12-25
+notes: The AI chat needs a sign-in to a supported AI tool (a free Google account works) or a local Ollama model.
