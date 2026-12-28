@@ -1,0 +1,31 @@
+name: Loot Sense
+author: Jet777
+headline: Tells you to vendor an item or what to list it at, with one key press
+description: Price checker for Path of Exile 2 that says whether to vendor an
+  item or what to list it at. It can also watch your trade listings, mark the
+  items in your bag and keep a loot filter updated with live prices.
+url: https://github.com/Jetttyy777/LootSense
+games:
+  - poe2
+category: trade
+alsoIn:
+  - overlays-and-companions
+  - loot-filters
+tags:
+  - price-check
+  - overlay
+  - shop
+  - loot-filter
+platforms:
+  - windows
+pricing: free
+openSource: false
+status: active
+lastVerified: 2026-12-26
+notes: Only reads the English game client. The installer isn't code-signed, so
+  Windows shows a warning the first time.
+screenshots:
+  - price-check.webp
+  - bag-reader.webp
+  - main-window.webp
+  - my-build.webp
