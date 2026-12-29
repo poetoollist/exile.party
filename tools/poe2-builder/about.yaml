@@ -1,0 +1,18 @@
+name: PoE2 Builder
+description: Plan a passive tree in the browser, preview the point cost of a route, and compare Campaign and Mapping stages side by side.
+url: https://poe2builder.top/
+games:
+  - poe2
+category: build-planning
+tags:
+  - passive-tree
+  - build-planning
+  - import-export
+platforms:
+  - web
+pricing: free
+openSource: false
+status: active
+lastVerified: 2026-12-29
+screenshots:
+  - planner.png
