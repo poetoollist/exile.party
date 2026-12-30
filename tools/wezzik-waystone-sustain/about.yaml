@@ -1,0 +1,25 @@
+name: Wezzik Games — Waystone sustain & net returns
+description: Tracks usable waystone drops separately from purchases and calculates
+  ending stock, organic recovery and net returns per map used.
+url: https://games.wezzik.com/path-of-exile-2/waystone-sustain/
+games:
+  - poe2
+category: atlas-and-maps
+alsoIn:
+  - economy-and-data
+tags:
+  - waystones
+  - mapping
+  - profit
+platforms:
+  - web
+languages:
+  - es
+  - pt-BR
+pricing: free
+openSource: false
+author: Wezzik Games
+status: active
+lastVerified: 2026-12-30
+screenshots:
+  - sustain.png
