@@ -1,0 +1,29 @@
+name: Detour Campaign Tracker
+author: Detour Gaming
+headline: A browser checklist for permanent campaign rewards
+description: Browser checklist of permanent Path of Exile 2 campaign rewards with
+  four local character slots and a Spirit lookup that narrows down which reward
+  may be missing.
+url: https://detourgaming.com/path-of-exile-2/
+games:
+  - poe2
+category: leveling-and-guides
+alsoIn:
+  - atlas-and-maps
+tags:
+  - campaign-tracker
+  - checklist
+  - spirit
+platforms:
+  - web
+languages:
+  - de
+pricing: free
+openSource: false
+status: active
+lastVerified: 2026-12-31
+notes: Rewards were compared with published guides, not playtested by the author.
+  Some Spirit totals match more than one location.
+screenshots:
+  - tracker.webp
+  - spirit-lookup.webp
