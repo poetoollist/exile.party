@@ -1,0 +1,42 @@
+name: Exile Companion
+headline: Price check items with your phone camera, on console and PC
+description: Phone app that reads an item from your TV or monitor with the
+  camera and searches the official trade site. Also opens and edits Path of
+  Building builds, tracks currency prices, and has a campaign checklist.
+url: https://exilecompanion.com/
+games:
+  - poe1
+  - poe2
+category: trade
+alsoIn:
+  - build-planning
+  - overlays-and-companions
+tags:
+  - price-check
+  - ocr
+  - console
+  - mobile
+  - import-export
+platforms:
+  - android
+  - ios
+languages:
+  - de
+  - es
+  - fr
+  - pt-BR
+  - ru
+  - ja
+  - ko
+pricing: freemium
+openSource: false
+author: AES Tech AB
+status: active
+lastVerified: 2027-01-01
+notes: Free, with an optional subscription that removes ads. A Russian game
+  client needs your own Google Cloud Vision key.
+screenshots:
+  - price-check.webp
+  - build-planner.webp
+  - economy.webp
+  - campaign-guide.webp
